@@ -22,7 +22,7 @@ Correo: javier.garita.granados@est.una.ac.cr
 ## 📂 Estructura del repositorio
 
 ```
-📦 Programacion-I-Tutoria
+📦 Tutoria-Programacion-I-2026
 ├── Presentaciones/
 ├── Ejemplos/
 ├── Ejercicios/
