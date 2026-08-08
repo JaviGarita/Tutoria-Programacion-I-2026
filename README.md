@@ -19,20 +19,6 @@ Correo: javier.garita.granados@est.una.ac.cr
 
 ---
 
-## 📂 Estructura del repositorio
-
-```
-📦 Tutoria-Programacion-I-2026
-├── Presentaciones/
-├── Ejemplos/
-├── Ejercicios/
-├── Proyectos/
-├── Recursos/
-└── README.md
-```
-
----
-
 ## 🗂️ Temas del curso
 
 - Github, IDEs y IA.
